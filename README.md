@@ -1,10 +1,13 @@
+> [!WARNING]
+> ⚠️ **This is the legacy v2 Nylas Ruby SDK and is no longer maintained.**
+>
+> Nylas API v2 is deprecated. For new projects use the **[v3 Ruby SDK](https://github.com/nylas/nylas-ruby)** — start with the [SDK guide](https://developer.nylas.com/docs/v3/sdks/ruby/).
+
 <img width="100%" alt="Nylas" src="https://github.com/user-attachments/assets/137517ae-244d-47a5-8ca7-b12984971fc4" />
 
 # Nylas Ruby SDK (Legacy/API v2)
 
-> ⚠️ **This is the legacy v2 Nylas Ruby SDK, and is no longer maintained.**
-> Nylas API v2 is deprecated. For new projects, use the **[v3 Ruby SDK](https://github.com/nylas/nylas-ruby)** —
-> start with the [SDK guide](https://developer.nylas.com/docs/v3/sdks/ruby/).
+<p><img src="https://img.shields.io/badge/Status-Deprecated-critical?style=for-the-badge" alt="Status: Deprecated" /></p>
 
 This is the legacy version of the Nylas Ruby SDK, which supports the Nylas API v2. This version of the SDK is currently in maintenance mode and is supported for the purpose of assisting with migration to the new API v3. We recommend migrating and using the current [Nylas Ruby SDK](https://www.github.com/nylas/nylas-ruby) for the latest and greatest features.
 
