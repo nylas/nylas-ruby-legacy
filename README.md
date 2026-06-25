@@ -1,8 +1,13 @@
-<a href="https://www.nylas.com/">
-    <img src="https://brand.nylas.com/assets/downloads/logo_horizontal_png/Nylas-Logo-Horizontal-Blue_.png" alt="Aimeos logo" title="Aimeos" align="right" height="60" />
-</a>
+> [!WARNING]
+> ⚠️ **This is the legacy v2 Nylas Ruby SDK and is no longer maintained.**
+>
+> Nylas API v2 is deprecated. For new projects use the **[v3 Ruby SDK](https://github.com/nylas/nylas-ruby)** — start with the [SDK guide](https://developer.nylas.com/docs/v3/sdks/ruby/).
+
+<img width="100%" alt="Nylas" src="https://github.com/user-attachments/assets/137517ae-244d-47a5-8ca7-b12984971fc4" />
 
 # Nylas Ruby SDK (Legacy/API v2)
+
+<p><img src="https://img.shields.io/badge/Status-Deprecated-critical?style=for-the-badge" alt="Status: Deprecated" /></p>
 
 This is the legacy version of the Nylas Ruby SDK, which supports the Nylas API v2. This version of the SDK is currently in maintenance mode and is supported for the purpose of assisting with migration to the new API v3. We recommend migrating and using the current [Nylas Ruby SDK](https://www.github.com/nylas/nylas-ruby) for the latest and greatest features.
 
@@ -11,7 +16,7 @@ This is the legacy version of the Nylas Ruby SDK, which supports the Nylas API v
 - Ruby 2.3 or above.
 - Ruby Frameworks: `rest-client`, `json`, `yajl-ruby`.
 
-We support Rails 4.2 and above. A more detailed compatibility list can be found in our [list of Gemfiles](https://github.com/nylas/nylas-ruby/tree/master/gemfiles).
+We support Rails 4.2 and above. A more detailed compatibility list can be found in the [legacy SDK repository](https://github.com/nylas/nylas-ruby-legacy).
 
 ### Install
 
@@ -75,7 +80,7 @@ gem install nylas-legacy
 
 To use this SDK, you first need to [sign up for a free Nylas developer account](https://nylas.com/register).
 
-Then, follow our guide to [setup your first app and get your API access keys](https://docs.nylas.com/docs/get-your-developer-api-keys).
+Then, follow our guide to [setup your first app and get your API access keys](https://developer.nylas.com/docs/v3/getting-started/).
 
 All of the functionality of the Nylas Communications Platform is available through the `API` object. To access data for an account that’s connected to Nylas, create a new API client object and pass the variables you gathered when you got your developer API keys. In the following example, replace `CLIENT_ID`, `CLIENT_SECRET`, and `ACCESS_TOKEN` with your values.
 
@@ -98,7 +103,7 @@ message = nylas.messages.first
 puts(message.subject)
 ```
 
-To learn more about how to use the Nylas Ruby SDK, please refer to our [Ruby](https://docs.nylas.com/docs/quickstart-ruby) [SDK QuickStart Guide](https://docs.nylas.com/docs/quickstart-ruby).
+To learn more about how to use the Nylas Ruby SDK, please refer to our [Ruby](https://developer.nylas.com/docs/v3/sdks/ruby/) [SDK QuickStart Guide](https://developer.nylas.com/docs/v3/sdks/ruby/).
 
 ## 💙 Contributing
 
